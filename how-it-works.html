@@ -88,11 +88,37 @@
       box-shadow: 0 4px 20px rgba(13, 6, 45, 0.04) !important;
       padding-top: 14px !important;
       padding-bottom: 14px !important;
+      overflow: hidden !important;
       transform: none !important;
       opacity: 1 !important;
       visibility: visible !important;
       animation: none !important;
       transition: none !important;
+    }
+
+    .navbar-logo-link {
+      position: relative !important;
+      z-index: 1 !important;
+      padding: 0 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+
+    .navbar-logo-link::before {
+      content: "" !important;
+      position: absolute !important;
+      left: -64px !important;
+      right: -72px !important;
+      top: -24px !important;
+      bottom: -24px !important;
+      z-index: -1 !important;
+      pointer-events: none !important;
+      background:
+        radial-gradient(ellipse 52% 74% at 40% 48%, rgba(140, 196, 240, 0.62) 0%, rgba(178, 217, 248, 0.34) 48%, rgba(255, 255, 255, 0) 78%),
+        radial-gradient(ellipse 56% 72% at 66% 54%, rgba(184, 210, 248, 0.44) 0%, rgba(220, 236, 252, 0.2) 52%, rgba(255, 255, 255, 0) 80%) !important;
+      filter: blur(10px) !important;
     }
 
     /* Active navigation link text color */
@@ -361,7 +387,7 @@
               <span
                 style="font-family: 'Inter Tight', sans-serif; font-weight: 800; font-size: 21px; color: #0D062D; letter-spacing: -0.03em; line-height: 1.1;">FieldPilot</span>
               <span
-                style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 9.5px; color: #64748B; letter-spacing: 0.01em; line-height: 1.1; margin-top: 2px; white-space: nowrap;">Powering Your Field Workforce</span>
+                style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 9.5px; color: #475569; letter-spacing: 0.01em; line-height: 1.1; margin-top: 2px; white-space: nowrap;">Powering Your Field Workforce</span>
             </div>
           </a>
           <nav role="navigation" class="navbar-menu w-nav-menu">
