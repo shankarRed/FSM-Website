@@ -1,7 +1,7 @@
 /**
- * FSM (Field Service Management) - Business Solution Landing Page
+ * FieldPilot (Field Service Management) - Business Solution Landing Page
  * Interactive Logic, FAQ Accordion, Live Tickers, & Micro-Animations
- * Designed for FSM Platform
+ * Designed for FieldPilot Platform
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -231,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '5': {
       title: 'Step 5: Track Destination',
       desc: 'Determine customer location coordinates using geoforwarding concepts and obtain accurate latitude and longitude for seamless field navigation.',
-      actor: 'FSM Platform & Support Assistant',
+      actor: 'FieldPilot Platform & Support Assistant',
       action: 'Resolve address coordinates via geoforwarding and routing',
       output: 'Verified on-site destination with geo-coordinates',
       visualBadge: 'Location Intelligence',
@@ -258,7 +258,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '8': {
       title: 'Step 8: Close & Notify',
       desc: 'Formalize ticket closure in the system, trigger automated email notifications to all stakeholders, and update operational reporting dashboards.',
-      actor: 'FSM Workflow Engine',
+      actor: 'FieldPilot Workflow Engine',
       action: 'Archive ticket, update tenant metrics, and dispatch alerts',
       output: 'Resolved ticket record, closed SLA log, and audit history',
       visualBadge: 'Workflow Closure',

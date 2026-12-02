@@ -40,6 +40,7 @@ const STATIC_FILES = {
   '/js/main.js': path.join(__dirname, 'js', 'main.js'),
   '/js/webflow.js': path.join(__dirname, 'js', 'webflow.js'),
   '/assets/fsm-dashboard-hero.png': path.join(__dirname, 'assets', 'fsm-dashboard-hero.png'),
+  '/assets/fsm-step-mockup.png': path.join(__dirname, 'assets', 'fsm-step-mockup.png'),
   '/assets/sla-performance-overview.jpg': path.join(__dirname, 'assets', 'sla-performance-overview.jpg'),
 };
 

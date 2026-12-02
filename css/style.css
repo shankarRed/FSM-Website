@@ -1,7 +1,7 @@
 /* ==========================================================================
-   FSM (Field Service Management) - Business Solution Landing Page
+   FieldPilot (Field Service Management) - Business Solution Landing Page
    Enterprise Design System & Animation Engine
-   Designed for FSM Platform
+   Designed for FieldPilot Platform
    Typography: Inter Tight (TaskGo Enterprise Design Style)
    ========================================================================== */
 
@@ -2501,7 +2501,7 @@ button {
   will-change: auto !important;
 }
 
-/* Integrations Center FSM Logo Badge & Symmetrical Alignment */
+/* Integrations Center FieldPilot Logo Badge & Symmetrical Alignment */
 .tools-container {
   position: relative !important;
   display: flex !important;
